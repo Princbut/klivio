@@ -91,7 +91,7 @@ form[role="search"] button {
 }
 .btn-gradient {
     background: linear-gradient(90deg, var(--green), var(--blue));
-    color: var(--navy)!important;
+    color: var(--navy);
 }
 .container {
     max-width: 1200px;
@@ -108,4 +108,25 @@ form[role="search"] button {
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+}
+.hero {
+    background: linear-gradient(90deg, rgb(68 221 137 / 0.85), rgb(31 181 224 / 0.85)), url("../img/bg-header.png") center / cover;
+    text-align: center;
+    padding-block: 6rem;
+}
+.hero h1 {
+    text-transform: uppercase;
+    font-weight: 500;
+}
+.hero p {
+    text-transform: uppercase;
+}
+.hero .btn {
+    margin-top: 1.5rem;
+}
+.course-card {
+    margin-right: 20px;
+}
+.course-grid {
+    display: flex;
 }
