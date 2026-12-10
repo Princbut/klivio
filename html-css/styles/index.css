@@ -16,13 +16,23 @@ body {
 body, h1, h2, h3, p, ul, figure, blockquote {
     margin: 0;
 }
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
 header {
     background: var(--navy);
     padding-block: 0.75rem;
 }
 header .container {
     display: flex;
-    align-content: center;
+    align-items: center;
     justify-content: space-between;
     gap: 2rem;
 }
@@ -35,10 +45,14 @@ header a {
     text-decoration: none;
     font-size: 0.875rem;
 }
+
+input, button, textarea {
+    font: inherit;
+}
+
 form[role="search"] {
     display: flex;
     border: 1px solid var(--white);
-    width: 100%;
     border-radius: 4px;
     flex: 0 1 400px;
 }
@@ -47,8 +61,15 @@ form[role="search"] input {
     border: none;
     color: var(--white);
     padding: 0.5rem;
+    flex: 1;
+}
+form[role="search"] input::placeholder {
+    color: var(--white);
+    opacity: 0.8;
 }
 form[role="search"] button {
+    color: var(--white);
+    cursor: pointer;
     background: transparent;
     border: none;
 }
@@ -70,16 +91,7 @@ form[role="search"] button {
 }
 .btn-gradient {
     background: linear-gradient(90deg, var(--green), var(--blue));
-}
-ul {
-    padding: 0;
-    list-style: none;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
+    color: var(--navy)!important;
 }
 .container {
     max-width: 1200px;
