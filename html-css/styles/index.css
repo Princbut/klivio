@@ -130,3 +130,6 @@ form[role="search"] button {
 .course-grid {
     display: flex;
 }
+.course-card img {
+    width: 100%;
+}
