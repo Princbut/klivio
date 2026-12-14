@@ -13,16 +13,20 @@
 
     <link rel="stylesheet" href="styles/index.css">
     <script>
+        /*
         const {hostname,pathname} = window.location;
         if((hostname !== 'localhost' && !String(hostname).includes("wsl")) && hostname !== "klivio.ran.re") {
             window.location = `https://klivio.ran.re${pathname}`
-        }
+        }*/
     </script>
 </head>
 <body>
 <header>
     <div class="container">
         <a href="#"><img src="img/logo.png" alt="Klivio Logo" width="430" height="155"></a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button"><span class="hide">Menu</span><i class="fa-solid fa-bars" aria-hidden="true"></i></label>
+
         <nav><ul><li><a href="#formations">Les formations</a></li></ul></nav>
         <form role="search">
             <label for="search-input" class="hide">Rechercher</label>
@@ -253,11 +257,11 @@
             <div class="become-author-text">
                 <h2>Créez vos formations avec Klivio</h2>
                 <ul class="icon-list">
-                    <li><i class="fa-solid fa-percent" aria-hidden="true"></i>Commission unique, au pourcentage sur les ventes</li>
-                    <li><i class="fa-solid fa-bullhorn" aria-hidden="true"></i>Mise en avant sur la plateforme</li>
-                    <li><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>Contrôle total sur le cours : contenu, prix</li>
+                    <li><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>Commission unique, au pourcentage sur les ventes</li>
+                    <li><i class="fa-regular fa-heart" aria-hidden="true"></i>Mise en avant sur la plateforme</li>
+                    <li><i class="fa-solid fa-pencil" aria-hidden="true"></i>Contrôle total sur le cours : contenu, prix</li>
                     <li><i class="fa-solid fa-gears" aria-hidden="true"></i>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc</li>
-                    <li><i class="fa-solid fa-id-card" aria-hidden="true"></i>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</li>
+                    <li><i class="fa-solid fa-portrait" aria-hidden="true"></i>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</li>
                 </ul>
             </div>
         </div>
